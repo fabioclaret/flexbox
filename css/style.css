@@ -1,0 +1,205 @@
+body{
+    padding-bottom: 500px;
+}
+
+/* 1 - Flexbox */
+.flex{
+    display:flex;
+    gap:10px;
+    background-color: lightgray;
+    margin-bottom: 20px;
+}
+
+/* 2 - Flex Direction Column */
+.column{
+    display:flex;
+    background-color: lightgray;
+    flex-direction: column;
+}
+
+/* 3 - wrap */
+.wrap {
+    flex-wrap: wrap;
+    display: flex;
+    margin-bottom: 20px;
+}
+
+.box {
+    height: 40px;
+    width: 33%;
+    border: 1px solid red;
+}
+
+
+hr{    margin: 40px 0;
+}
+
+
+/* 4 - Justify Content */
+.center,
+.space-around,
+.space-between,
+.end {
+    display: flex;
+    margin-bottom: 20px;
+    background-color: lightgray;
+   
+}
+
+.center .box,
+.space-around .box,
+.space-between .box,
+.end .box {
+  width: 50px;
+}
+
+.center {
+  justify-content: center;
+}
+
+.space-around {
+  justify-content: space-around;
+}
+.space-between {
+  justify-content: space-between;
+}
+
+.end {
+  justify-content: flex-end;
+}
+
+/* 5 - Align Items */
+.align-start,
+.align-center,
+.flex-end,
+.stretch {
+  display: flex;
+  margin-bottom: 20px;
+  background-color: lightgray;
+}
+
+.align-center,
+.flex-end,
+.stretch {
+    display:flex;
+    margin-bottom: 20px;
+    border: 1px solid blue;
+    height: 200px;
+}
+
+.align-center .box, 
+.flex-end .box,
+.stretch .box {
+    width: 50px;
+}
+
+.align-center {
+    align-items: center;
+    justify-content: center;
+}
+
+.flex-end
+{
+    align-items: flex-end;
+    justify-content: center;
+}
+.stretch {
+    align-items: stretch;
+    justify-content: center;
+}
+
+.stretch .box {
+    height: auto;
+}
+
+/* 6 - gap */
+.gap {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    border  : 1px solid green;
+    gap: 10px;
+}
+
+.gap .box {
+    width: 32%;
+}
+
+/* 7 - order */
+.order {
+    display: flex;
+}
+
+#one {
+    order: 1;
+    background-color: lightblue;
+}
+#two {
+    order: 2;
+    background-color: lightgreen;
+}
+#three {
+    order: 3;
+    background-color: lightcoral;
+}
+
+/* 8 - flex grow */
+.grow {
+    display: flex;
+    border: 1px solid purple;
+}
+
+.grow .box {
+    flex: 1;
+}
+
+.grow .big{
+    flex:2;
+    background-color: orange;
+}
+
+/* 9 - flex basis */
+.basis {
+    display: flex;
+    border: 1px solid purple;
+}
+
+.basis .box {
+    flex-basis: 20px;
+}
+
+.basis .big{
+    flex-grow: 1;
+    background-color: orange;
+}
+
+/* 10 - Shrink */
+.shrink {
+    display: flex;
+    border: 1px solid purple;
+}
+.shrink .box{
+    flex-grow: 1;
+    flex-shrink: 1;
+    flex-basis: 250px;
+    width: auto;
+}
+.shrink .small{
+    flex-shrink: 2;
+    background-color: orange;
+}
+
+/* 11- Shorthand */
+.shorthand {
+    display: flex;
+    border: 1px solid purple;
+}
+.shorthand .box{
+    flex: 1 1 50px;
+    width: auto;
+}
+
+.shorthand .different{
+    flex: 3 1 400px;
+    background-color: orange;
+}
